@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D旋转</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}
+        body{width:100vw;height:100vh;overflow:hidden;background:linear-gradient(135deg,#111,#222,#111);display:flex;justify-content:center;align-items:center;perspective:1600px}
+        .box{width:360px;height:420px;position:relative;transform-style:preserve-3d;animation:rotateX 15s linear infinite}
+        @keyframes rotateX{0%{transform:rotateX(0deg)}100%{transform:rotateX(2160deg)}}
+        .box img{position:absolute;width:100%;height:100%;object-fit:cover;border-radius:12px;backface-visibility:hidden;box-shadow:0 0 30px rgba(180,220,255,.2);transition:all .5s ease}
+        .box img:nth-child(1){transform:rotateX(0deg) translateZ(600px)}
+        .box img:nth-child(2){transform:rotateX(60deg) translateZ(600px)}
+        .box img:nth-child(3){transform:rotateX(120deg) translateZ(600px)}
+        .box img:nth-child(4){transform:rotateX(180deg) translateZ(600px)}
+        .box img:nth-child(5){transform:rotateX(240deg) translateZ(600px)}
+        .box img:nth-child(6){transform:rotateX(300deg) translateZ(600px)}
+    </style>
+</head>
+<body>
+    <div class="box">
+        <img src="imges/fg1.jpeg">
+        <img src="imges/fg2.jpeg">
+        <img src="imges/fg3.jpeg">
+        <img src="imges/jxl.png">
+        <img src="imges/sy.jpeg">
+        <img src="imges/tsg.png">
+    </div>
+</body>
+</html>
